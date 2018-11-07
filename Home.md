@@ -44,7 +44,6 @@ However, the majority of popular screen sizes are divisible by 8 which makes for
 
 Our responsive layout grid adapts to screen size and orientation, ensuring consistency across layouts. The responsive UI is based on a column-variate grid layout. A simplified summary would be that the grid has 12 columns on desktop computers, 8 columns on tablets and 4 columns on handsets. Margins and spacing between columns vary, depending on the available screen width, but they are always fixed to a specific width. Only the columns have fluid widths. Se our Breakpoint System below for a more detailed explanation:
 
-[Breakpoint System](https://www.notion.so/acb288f95fd24e1190e31f120ebfed8b)
 
 ## Baseline Grid & Spacing
 
