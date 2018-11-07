@@ -51,7 +51,7 @@ An 8px baseline grid determines the spacing and sizes of our visual components t
 
 Smaller components, such as iconography and typography, can align to an increments of 8 grid (e.g. 2px or 4px).
 
-![](Untitled-ad941217-df96-4238-8669-2469a82c7434.png)
+![](https://github.com/rdey/designsystem/blob/master/Untitled-ad941217-df96-4238-8669-2469a82c7434.png)
 
 **The sizing of components and the spacing between them are based on the 8 point rule, to ensure a pleasing vertical rhythm and maintain consistency throughout the interface** 
 
