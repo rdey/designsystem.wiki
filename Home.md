@@ -14,7 +14,7 @@ By limiting our options, we reduce uncertainties and subsequently speed up our d
 
 When all of our measurements follow the same rules we maintain consistency, thereby strengthening the quality of our visual platform.
 
-## **Why the number 8?**
+## Why the number 8?
 
 Measuring with increments of 8 offers a good amount of options, whereas a 6 point system would encumber us with too many variables and a 10 point system would be too limiting. 
 
@@ -24,7 +24,7 @@ Utilizing an even number like 8 to size and space elements makes scaling for a w
 
 However, the majority of popular screen sizes are divisible by 8 which makes for an easy fit. 
 
-## **Value**
+## Value
 
 **For our Development Team:**
 
@@ -80,7 +80,7 @@ Color theory is concerned with blending guidance, the effects that can be achiev
 
 ---
 
-COLOR PSYCHOLOGY
+### COLOR PSYCHOLOGY
 
 For centuries and across cultures, colour has been used to evoke emotion and convey meaning.
 
@@ -104,7 +104,7 @@ However, by applying color psychology we can strengthen our brand perception by 
 
 ---
 
-VALUES & ASSOCIATIONS
+### VALUES & ASSOCIATIONS
 
 Every single interaction that our users perform with us — whether they are attending an investor event, doing company research on our website or contacting customer support — should be characterized by *Spirit, Insight* and *Professionalism*. These values are a natural extension of the culture at the heart of our identity:
 
@@ -161,7 +161,7 @@ blue.
 
 ---
 
-INTRODUCTION
+### INTRODUCTION
 
 The Base color at Redeye is based on a Hue angle of 240 degrees and the Primary Accent color is based on a Hue angle of 360. These Hue angles  are derived from our 8 point rule:
 
@@ -177,7 +177,7 @@ On top of the Base color and Primary Accent color we use various shades of white
 
 ---
 
-BASE COLOR
+### BASE COLOR
 
 The base color at Redeye, with a Hue angle of 240, is known as Primary Blue.
 Since we are using a dark color theme at Redeye, the blue hue won’t be clearly visible to the naked eye. The user will only perceive the color as blue subconsciously. This is in accordance with the theory of color and its power to evoke emotional responses in people.
@@ -225,7 +225,7 @@ The result is a natural near black color with a hint of blue in it. The color bl
 
 ---
 
-PRIMARY ACCENT COLOR
+### PRIMARY ACCENT COLOR
 
 Numerous studies reveal that saturation seems to be the main property connected with color’s ability to elicit orienting response. Highly saturated colors are simply better at capturing attention regardless of Hue. So it stands to reason that we should reserve bright, saturated colors for *Calls To Action* and highlighting contextually important areas of the user interface, so that they are easy to identify and act upon.
 
@@ -269,7 +269,7 @@ The result is a vibrant red color with a hint of pink in it. The color red evoke
 
 ---
 
-SECONDARY ACCENT COLOR
+### SECONDARY ACCENT COLOR
 
 Our secondary accent colors are simply built with various shades of neutral gray with high sequential brightness values based on our 8 point rule. It comes in a number of shades in order for us to create various forms of visual weight, also known as element emphasis.
 
@@ -279,7 +279,7 @@ Our secondary accent colors are simply built with various shades of neutral gray
 
 ---
 
-SUPPLEMENT COLORS
+### SUPPLEMENT COLORS
 
 Supplement colors are used sparingly on our digital platform, mainly for representing different data sources in charts and graphs, or whenever we need an additional color for CTA purposes.
 
@@ -287,7 +287,7 @@ Supplement colors are used sparingly on our digital platform, mainly for represe
 
 ---
 
-SUPPORT COLORS
+### SUPPORT COLORS
 
 Support colors are meant for indicating user feedback. The main examples of this are *Success*, *Warning*, *Error* and *Informational* feedback, such as:
 
@@ -302,7 +302,7 @@ Support colors are meant for indicating user feedback. The main examples of this
 
 ---
 
-MAIN COLORS
+### MAIN COLORS
 
 ***Base Color***
 
@@ -332,7 +332,7 @@ MAIN COLORS
 
 ---
 
-ROBOTO
+### ROBOTO
 
 Our main font is Roboto. Designed by Google specifically for usage in screen based media, it is largely geometric, while at the same time featuring friendly and open curves. While some grotesks distort their letterforms to force a rigid rhythm, Roboto allows letters to be settled into their natural width. This makes for a more natural reading rhythm more commonly found in humanist and serif types.
 
@@ -347,7 +347,7 @@ The font family supports all Latin, Cyrillic, and Greek characters in Unicode 7.
 
 ---
 
-ROBOTO MONO
+### ROBOTO MONO
 
 We use Roboto Mono for displaying tabular numbers. Related to its variable width cousin, Roboto Mono is a monospaced addition to the Roboto type family. Like the other members of the Roboto family, the fonts are optimized for readability on screens across a wide variety of devices and reading environments. 
 
@@ -358,7 +358,7 @@ We use Roboto Mono for displaying tabular numbers. Related to its variable width
 
 ---
 
-OSWALD
+### OSWALD
 
 Oswald is a reworking of the classic style historically represented by the 'Alternate Gothic' sans serif typefaces that were used mainly for news headlines and tabloid sheets. 
 
@@ -380,7 +380,7 @@ The one exception to the rule is the 10pt *Overline heading*, which is used for 
 
 ---
 
-DISPLAY SIZES
+### DISPLAY SIZES
 
 Display sizes are used for information that needs to have a high visual weighting:
 
@@ -389,7 +389,7 @@ Display sizes are used for information that needs to have a high visual weightin
 
 ---
 
-SUBTITLE SIZES
+### SUBTITLE SIZES
 
 Subtitles are used for labeling:
 
@@ -398,7 +398,7 @@ Subtitles are used for labeling:
 
 ---
 
-BODY SIZES
+### BODY SIZES
 
 We use a number of sizes for body text:
 
@@ -420,7 +420,7 @@ The W3C (World Wide Web Consortium) has adressed this by issuing a set of Web Co
 
 ---
 
-READABILITY
+### READABILITY
 
 Redeye focuses mainly on the readability aspect of these guidelines, as the majority of our content is textual. 
 
@@ -430,7 +430,7 @@ This is why following Accessibility guidelines is crucial. By maintaining suffic
 
 ---
 
-SCORE AND RATIO
+### SCORE AND RATIO
 
 There is an [equation provided by the WCAG](https://www.w3.org/TR/2008/REC-WCAG20-20081211/#relativeluminancedef) that determines these two values:
 
