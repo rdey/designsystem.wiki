@@ -1,1 +1,0 @@
-[Introduction](https://github.com/rdey/designsystem/wiki/01.-Introduction)
